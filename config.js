@@ -20,7 +20,7 @@ window.BDAY_CONFIG = {
   name: "Trịnh Bảo Ngọc",
   nickname: "Em yêu",
   lights: "BAO NGOC",
-  portrait: "assets/images/person.png",
+  portrait: "assets/images/photo1.jpg",
 
   from: "Quốc Phú",
   replyLink: "",
@@ -34,7 +34,17 @@ window.BDAY_CONFIG = {
 
   photos: [
     { src: "assets/images/photo1.jpg", caption: "Cô gái anh yêu ❤️" },
-    { src: "assets/images/photo2.jpg", caption: "Nụ cười anh thương" }
+    { src: "assets/images/photo2.jpg", caption: "Nụ cười anh thương" },
+    { src: "assets/images/photo3.jpg", caption: "Em là điều tuyệt vời trong cuộc đời anh" },
+    { src: "assets/images/photo4.jpg", caption: "Bảo Ngọc của anh thật đáng yêu" },
+    { src: "assets/images/photo5.jpg", caption: "Thương em nhiều hơn mỗi ngày" },
+    { src: "assets/images/photo6.jpg", caption: "Bình yên của anh là khi có em" },
+    { src: "assets/images/photo7.jpg", caption: "Mong em luôn cười thật nhiều" },
+    { src: "assets/images/photo8.jpg", caption: "Cảm ơn em đã đến bên anh" },
+    { src: "assets/images/photo9.jpg", caption: "Cùng nhau tạo thêm thật nhiều kỷ niệm nhé" },
+    { src: "assets/images/photo10.jpg", caption: "Mong tuổi 19 của em thật rực rỡ" },
+    { src: "assets/images/photo11.jpg", caption: "Chúc cô gái của anh luôn hạnh phúc" },
+    { src: "assets/images/photo12.jpg", caption: "Quốc Phú yêu Bảo Ngọc ❤️" }
   ],
 
   music: {
@@ -50,7 +60,7 @@ Gửi Trịnh Bảo Ngọc,
 người con gái anh yêu nhấtttttttttttttttttttttttttt!
 
 Ngày 3 tháng 12 năm 2007,
-một cô bé đáng yêu lúc mới sinh ra 
+một cô bé đáng yêu lúc mới sinh ra
 chỉ có 1 tay trái và 1 tay phải
 đã đến với thế giới này.
 
