@@ -17,253 +17,222 @@
    5. Lines that start with // are notes for you. The page ignores them.
    ========================================================================= */
 window.BDAY_CONFIG = {
+  name: "Trịnh Bảo Ngọc",
+  nickname: "Em yêu",
+  lights: "BAO NGOC",
+  portrait: "assets/images/person.png",
 
-  /* ---------- 1. Who it's for --------------------------------------------- */
-  name: "Baabyy",        // her name, the way you'd write it in a sentence
-  nickname: "Baby",      // what you call her. "" = use her name instead
-  lights: "",            // what the sign spells at the big moment.
-                         // "" = her name. Up to 20 letters; spaces allowed.
-                         // Examples: "BAABYY", "HBD BABY". Two words can wrap to two lines.
-  portrait: "assets/images/person.png",   // her picture for the "Starring" slide. "" = none
+  from: "Quốc Phú",
+  replyLink: "",
 
-  /* ---------- 2. Who it's from -------------------------------------------- */
-  from: "",              // your name. "" = your name is never shown anywhere
-  replyLink: "",         // optional: a link she can tap at the very end to message you,
-                         // e.g. "https://wa.me/6281234567890". "" = no button
+  birthdayDate: "2026-12-03",
+  locale: "vi-VN",
+  clock: "24h",
 
-  /* ---------- 3. Dates and clocks ----------------------------------------- */
-  birthdayDate: "",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
-                         // Before midnight of that day the page stays locked and shows
-                         // a countdown. "" = never locked.
-                         // Testing? Open index.html?preview to skip the lock.
-  locale: "en-US",       // how dates are written: "en-US", "en-GB", "id-ID", ...
-  clock: "12h",          // "12h" shows 12:03 AM, "24h" shows 00:03
+  age: 19,
+  candles: 5,
 
-  /* ---------- 4. The cake -------------------------------------------------- */
-  age: null,             // optional. A number like 24 puts number candles "2" and "4"
-                         // on the cake. null = plain candles instead
-  candles: 5,            // how many plain candles when age is null (1 to 9)
-
-  /* ---------- 5. Photos (1 to 12, any shape) ------------------------------- */
-  // Every photo is shown whole, never cropped. "caption" is optional: "" = none.
-  // Only photo1.jpg and photo2.jpg are listed: photo3.jpg to photo5.jpg in the
-  // folder are copies of them. To add a photo, put it in assets/images, copy the
-  // example line below, remove the // in front of it and change the file name.
-  // To remove a photo, delete its line.
   photos: [
-    { src: "assets/images/photo1.jpg", caption: "" },
-    { src: "assets/images/photo2.jpg", caption: "" },
-    // { src: "assets/images/photo3.jpg", caption: "" },
+    { src: "assets/images/photo1.jpg", caption: "Cô gái anh yêu ❤️" },
+    { src: "assets/images/photo2.jpg", caption: "Nụ cười anh thương" }
   ],
 
-  /* ---------- 6. Music ----------------------------------------------------- */
   music: {
-    src: "assets/audio/hbd.mp3",   // "" = no music at all
-    volume: 0.9,                   // 0 (silent) to 1 (full)
-    // At the big moment the room sings "happy birthday dear ..." and her name
-    // lights up exactly on the name. These three numbers fit hbd.mp3 only.
-    // Using another song? Leave them alone: when your song is a different
-    // length, the page notices and restarts your song from the top instead.
-    nameAt: 50.36,                 // the second where hbd.mp3 sings the name
-    beat: 0.673,                   // seconds per beat (89 beats a minute)
-    songLength: 77.45              // how long hbd.mp3 is, in seconds
+    src: "assets/audio/hbd.mp3",
+    volume: 0.9,
+    nameAt: 50.36,
+    beat: 0.673,
+    songLength: 77.45
   },
 
-  /* ---------- 7. Your message ---------------------------------------------- */
-  // One line here = one line on a card. An EMPTY line starts the next card.
-  // Up to 5 lines fit on a card; a longer card is split into smaller cards for you.
-  // No empty lines at all? Then the lines are grouped into cards of about 3.
-  // Every word is shown exactly as you type it.
   message: `
-Today is...
-as beautiful as other days
+Gửi Trịnh Bảo Ngọc,
+người con gái anh yêu nhấtttttttttttttttttttttttttt!
 
-but you realize
-another year has gone
-in a blink of the eyes
+Ngày 3 tháng 12 năm 2007,
+một cô bé đáng yêu lúc mới sinh ra 
+chỉ có 1 tay trái và 1 tay phải
+đã đến với thế giới này.
 
-however
-Do you know..?
-today is just special
-so special to you
+hôm nay, 3/12/2026,
+Em Ngọc đã bước sang tuổi 19.
+Chúc mừng sinh nhật emmmmm! ❤️
 
-that's why
-Let's make it...
-the best celebration ever
+Anh đã chuẩn bị món quà nhỏ này
+để gửi đến em những lời yêu thương
+mà đôi khi anh chưa biết cách nói hết.
 
-and let me share...
-a piece of happiness to you
-I made all this...
-as a birthday present to you
+Cảm ơn em vì đã xuất hiện
+trong cuộc đời anh.
+Cảm ơn em vì đã cho anh
+cơ hội được yêu thương em:D.
 
-I'm glad we met on zzz
-thanks for the friendship we made
-thanks for everything
+Tuổi 19, anh chúc em
+luôn luôn xinh đẹp, khỏe mạnh,
+và sống với một trái tim lương thiện, ấm áp.
 
-I wish you all the best
-May your life be at ease
-May all your wishes come true
+Mong những ước mơ của em
+sẽ từng bước trở thành hiện thực.
+Mong em luôn tự tin
+và được sống theo điều mình yêu thích.
 
-Remember
-your ambitions
-you live as a free bird...
-flying in the blue sky
+Nếu có những ngày em thấy mệt,
+đừng quên rằng em có thể tựa vào anh.
+Anh mong mình sẽ luôn biết cách
+lắng nghe, thấu hiểu và yêu thương em.
 
-Now things are different...
-real story of your life
-is just about to begin
-indeed..
+Anh không mong mọi ngày đều hoàn hảo.
+Anh mong chúng ta có thể
+cùng nhau vượt qua những ngày khó khăn
+và luôn trân trọng lẫn nhau.
 
-but...
-don't worry
+Hãy cứ cười thật nhiều nhé,
+vì anh rất thích nụ cười răng thỏ của em.
+Mong tuổi mới mang đến cho em
+thật nhiều điều dịu dàng và tốt đẹp.
 
-because...
-God has your back
+Bây giờ, hãy nhắm mắt
+và gửi một điều ước cho tuổi 19.
+Anh mong điều ước ấy sẽ thành sự thật.
 
-and
-this year will be better
-and I hope
-you'll find...
-happiness along the way
+Chúc mừng sinh nhật, Bảo Ngọc!
+Chúc EM IU của anh một tuổi 19 rực rỡ.
+I LOVE YOU SO MUCHHHHHH! ❤️
 
-keep your spirit up
-enjoy every single moment...
-that you experience today
-
-fill it with your most beautiful smile
-and make it the best memory..
-
-lastly...
-I'd like to wish you one more time
-a very happy birthday babyy ❤️
+Yêu em NGỌCCCCCCCCCCCCCCCC,
 `,
 
-  /* ---------- 8. Analytics (optional) -------------------------------------- */
-  googleAnalyticsId: "G-8SQ2H9J48M",   // "" = no tracking script is loaded at all
+  googleAnalyticsId: "",
 
-  /* ---------- 9. Every word on the screen ---------------------------------- */
-  // Reword or translate anything below. Words in {curly braces} are filled in
-  // for you, so keep them as they are:
-  //   {name} {nickname} {from} {lights} {age} {time} {date} {n} {total}
-  // A line that uses {from} is simply not shown while "from" (part 2) is "".
   ui: {
     meta: {
-      title: "Happy birthday, {name}"                     // the browser tab
+      title: "Chúc mừng sinh nhật, {name} ❤️"
     },
-    chrome: {                                             // the thin bar at the top
-      slate: "Scene {n} of {total}",
-      soundHint: "(Sound on, if you can)",
-      pauseMusic: "Pause music",
-      playMusic: "Play music"
+
+    chrome: {
+      slate: "Phần {n} / {total}",
+      soundHint: "(Em hãy bật âm thanh nhé)",
+      pauseMusic: "Tạm dừng nhạc",
+      playMusic: "Phát nhạc"
     },
-    countdown: {                                          // only if birthdayDate is in the future
-      slug: "INT. A DARK ROOM — NOT YET",
-      lead: "Not yet, {nickname}.",
-      line: "This room opens at midnight on your birthday.",
-      oneDay: "{n} DAY",                                  // shown before the clock: 1 DAY 03:14:09
-      manyDays: "{n} DAYS",                               // 2 DAYS 03:14:09
-      hint: "(Leave this open. It starts by itself.)",
-      timerLabel: "Time left until midnight"              // read aloud by screen readers
+
+    countdown: {
+      slug: "CĂN PHÒNG BÍ MẬT — ĐẾM NGƯỢC",
+      lead: "Chờ một chút nhé, {nickname}.",
+      line: "Món quà sẽ được mở vào đúng 0 giờ ngày sinh nhật em.",
+      oneDay: "{n} NGÀY",
+      manyDays: "{n} NGÀY",
+      hint: "(Hãy giữ trang này mở nhé. Món quà sẽ tự xuất hiện.)",
+      timerLabel: "Thời gian còn lại đến sinh nhật"
     },
-    dark: {                                               // scene 1: the dark room
-      slug: "INT. A DARK ROOM — {time}",
-      leadOfficial: "It’s officially your birthday, {name}.",   // first hour of the day
-      leadToday: "It’s your birthday, {name}.",                 // later on the birthday
-      leadDefault: "Happy birthday, {name}.",                   // any other time
-      line: "Every light in here is yours to turn on.",
-      cordLabel: "Pull for the lights",
-      cordAria: "Pull the cord to turn on the lights",
-      cordHint: "(A tap works too.)",
-      lightsUp: "(Lights up. It’s all for you.)",
-      midnight: "(You came at midnight. Of course you did.)",
-      playRecord: "Put the record on"
+
+    dark: {
+      slug: "CĂN PHÒNG BÍ MẬT — {time}",
+      leadOfficial: "Chính thức đến sinh nhật em rồi, {name}!",
+      leadToday: "Hôm nay là sinh nhật em, {name}!",
+      leadDefault: "Chúc mừng sinh nhật, {name}!",
+      line: "Mọi ánh đèn trong căn phòng này đều dành cho em.",
+      cordLabel: "Kéo dây để bật đèn",
+      cordAria: "Kéo dây để thắp sáng căn phòng",
+      cordHint: "(Em cũng có thể chạm vào dây.)",
+      lightsUp: "(Tất cả đều dành riêng cho em.)",
+      midnight: "(Em đã đến vào đúng khoảnh khắc đặc biệt.)",
+      playRecord: "Bật đĩa nhạc"
     },
-    record: {                                             // scene 2: the record player
-      playing: "(It’s your song today.)",
-      blocked: "(No sound? Tap Play music, up top.)",
-      missing: "(The record’s quiet tonight. The show goes on.)",
-      projectorOn: "Turn on the projector"
+
+    record: {
+      playing: "(Bài hát hôm nay dành riêng cho em.)",
+      blocked: "(Không nghe thấy nhạc? Hãy nhấn Phát nhạc ở phía trên.)",
+      missing: "(Nhạc chưa phát được, nhưng món quà vẫn tiếp tục nhé.)",
+      projectorOn: "Bật máy chiếu"
     },
-    projector: {                                          // scene 3: the photos
-      starring: "STARRING",
+
+    projector: {
+      starring: "NHÂN VẬT CHÍNH",
       portraitAlt: "{name}",
-      next: "Next photo",
-      back: "Back",
-      skip: "Skip to the cake",
-      counter: "Photo {n} / {total}",
-      photoAlt: "Photo {n} of {total}",
-      captionHint: "(add a caption in config.js)",        // only seen with ?preview
-      bringCake: "Bring out the cake"
+      next: "Ảnh tiếp theo",
+      back: "Quay lại",
+      skip: "Đến bánh sinh nhật",
+      counter: "Ảnh {n} / {total}",
+      photoAlt: "Ảnh {n} trên {total}",
+      captionHint: "(Thêm chú thích trong config.js)",
+      bringCake: "Mang bánh sinh nhật ra"
     },
-    cake: {                                               // scene 4: candles and the wish
-      enter: "(Candles first. Then a wish.)",
-      strike: "Strike a match",
-      strikeHint: "(Tap it, or swipe the match along the box.)",
-      light: "Light the candles",
-      lightHint: "(Touch the flame to each wick, or tap Light the candles.)",
-      counter: "{n} of {total} lit",
-      candleAria: "Light candle {n} of {total}",
-      wish: "Make a wish. Take your time.",
-      hold: "Hold to blow out the candles",
-      holdLonger: "Hold it a little longer.",
-      useMic: "or blow into your mic",
-      micNote: "(Nothing is recorded.)",
-      listening: "Blow now. I’m listening.",
-      micFailed: "Couldn’t hear you. Hold the label instead."
+
+    cake: {
+      enter: "(Thắp nến rồi hãy ước một điều nhé!)",
+      strike: "Quẹt diêm",
+      strikeHint: "(Chạm hoặc kéo que diêm trên hộp.)",
+      light: "Thắp nến",
+      lightHint: "(Đưa ngọn lửa đến từng cây nến hoặc nhấn Thắp nến.)",
+      counter: "Đã thắp {n} / {total} ngọn nến",
+      candleAria: "Thắp ngọn nến {n} trên {total}",
+      wish: "Nhắm mắt và ước một điều nhé, em yêu.",
+      hold: "Nhấn giữ để thổi nến",
+      holdLonger: "Giữ thêm một chút nữa nhé.",
+      useMic: "Hoặc thổi vào micro",
+      micNote: "(Không ghi âm.)",
+      listening: "Em thổi nến đi nào!",
+      micFailed: "Chưa nghe thấy tiếng thổi. Em hãy nhấn giữ nút nhé."
     },
-    peak: {                                               // scene 5: your name in lights
-      title: "Happy birthday,",
-      wishMade: "(Wish made at {time}. Don’t tell anyone.)",
-      openCard: "Open your card",
-      encore: "Light your name again",
-      sr: "Happy birthday, {name}. Your name is in lights.",
-      srCustom: "Happy birthday, {name}. The sign says {lights}."
+
+    peak: {
+      title: "Chúc mừng sinh nhật,",
+      wishMade: "(Điều ước lúc {time}. Hãy giữ bí mật nhé.)",
+      openCard: "Mở thiệp của anh",
+      encore: "Thắp sáng tên em lần nữa",
+      sr: "Chúc mừng sinh nhật, {name}. Tên em đang tỏa sáng.",
+      srCustom: "Chúc mừng sinh nhật, {name}. Bảng đèn hiện {lights}."
     },
-    card: {                                               // scene 6: the cue cards
-      next: "Next card",
-      back: "Back",
+
+    card: {
+      next: "Đọc tiếp",
+      back: "Quay lại",
       counter: "{n} / {total}",
-      cardLabel: "Card {n} of {total}",
-      lightsOff: "Turn off the lights",
-      readAll: "Read it all at once"
+      cardLabel: "Thiệp {n} trên {total}",
+      lightsOff: "Tắt đèn",
+      readAll: "Đọc toàn bộ lời chúc"
     },
-    letter: {                                             // the whole message on one page
-      heading: "For {nickname}",
+
+    letter: {
+      heading: "Gửi {nickname} ❤️",
       stamp: "({date} · {time})",
-      signoff: "— {from}",
-      save: "Save it as a picture",
-      saved: "(Saved. Look in your downloads.)",
-      savedIos: "(Press and hold the picture to keep it.)",
-      close: "Close",
-      fileName: "a-letter-for-{name}"
+      signoff: "— Yêu em, {from}",
+      save: "Lưu thư thành ảnh",
+      saved: "(Đã lưu. Hãy kiểm tra thư mục tải xuống.)",
+      savedIos: "(Nhấn giữ hình ảnh để lưu.)",
+      close: "Đóng",
+      fileName: "Thu-sinh-nhat-{name}"
     },
-    curtain: {                                            // scene 7: one light stays on
-      direction: "(The show’s over. One light stays on for you.)",
-      title: "Happy birthday, {name}.",
-      playbill: "Opening night · {date} · {time}",
-      credit: "Lights, music and words by {from}.",
-      replay: "Start from the top",
-      relight: "or light the candles again",
-      reply: "Write back to {from}",
-      replyNoName: "Write back"
+
+    curtain: {
+      direction: "(Món quà đã kết thúc, nhưng vẫn còn một ánh đèn dành cho em.)",
+      title: "Chúc mừng sinh nhật, {name}. Anh yêu em! ❤️",
+      playbill: "Khoảnh khắc đặc biệt · {date} · {time}",
+      credit: "Món quà được chuẩn bị bằng tình yêu của {from}.",
+      replay: "Xem lại từ đầu",
+      relight: "Hoặc thắp nến một lần nữa",
+      reply: "Nhắn tin cho {from}",
+      replyNoName: "Gửi lời nhắn"
     },
-    rehearsal: {                                          // notes for YOU, only with ?preview
-      heading: "REHEARSAL NOTES",
-      start: "(Tap anywhere to start the show.)",
-      roll: "(Rehearsal: {scene}. Tap anywhere to roll.)",
-      photoFailed: "{file} didn’t load, so it’s skipped.",
-      tooManyPhotos: "Only the first 12 photos are shown.",
-      portraitFailed: "{file} didn’t load. The Starring slide shows the name only.",
-      musicFailed: "{file} didn’t load. The show runs without music.",
-      songSync: "Your song isn’t {seconds} seconds long, so the big moment restarts it from the top.",
-      signTrimmed: "The sign fits 20 characters, so it shows “{lights}”.",
-      signEmoji: "The sign can’t light up emoji (a heart works), so it shows “{lights}”.",
-      signSmall: "On phones the sign comes out small. A shorter word, or two words, reads bigger.",
-      dateInvalid: "birthdayDate “{value}” isn’t a date like 2026-12-01, so there’s no countdown.",
-      cardSplit: "A card had more than 5 lines, so it was split to fit.",
-      replyRefused: "replyLink should start with https://, so the Write back button is hidden.",
-      missingText: "Some words are missing in config.js: {key}.",
-      unknownWord: "{key} has {word}, which the page doesn’t know, so it’s left out. Check the spelling."
+
+    rehearsal: {
+      heading: "GHI CHÚ CHẠY THỬ",
+      start: "(Chạm vào màn hình để bắt đầu.)",
+      roll: "(Chạy thử: {scene}. Chạm để tiếp tục.)",
+      photoFailed: "Không tải được {file}, ảnh này sẽ bị bỏ qua.",
+      tooManyPhotos: "Chỉ hiển thị 12 ảnh đầu tiên.",
+      portraitFailed: "Không tải được {file}. Chỉ hiển thị tên.",
+      musicFailed: "Không tải được {file}. Trang sẽ chạy không có nhạc.",
+      songSync: "Bài hát không dài {seconds} giây nên sẽ được phát lại từ đầu.",
+      signTrimmed: "Bảng đèn chỉ chứa 20 ký tự nên hiển thị {lights}.",
+      signEmoji: "Bảng đèn không hỗ trợ emoji nên hiển thị {lights}.",
+      signSmall: "Bảng đèn hơi nhỏ trên điện thoại. Hãy sử dụng tên ngắn hơn.",
+      dateInvalid: "Ngày {value} không đúng định dạng YYYY-MM-DD.",
+      cardSplit: "Thiệp có hơn 5 dòng nên đã được chia nhỏ.",
+      replyRefused: "Liên kết nhắn tin phải bắt đầu bằng https://.",
+      missingText: "Thiếu nội dung trong config.js: {key}.",
+      unknownWord: "{key} chứa biến không xác định {word}. Hãy kiểm tra lại."
     }
   }
 };
